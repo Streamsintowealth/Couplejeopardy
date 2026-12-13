@@ -1,55 +1,55 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Family Jeopardy — Round 2</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Family Jeopardy — Round 3</title>
 <style>
-:root{color-scheme:dark;--bg:#080d2b;--panel:#101b45;--line:#293c73;--gold:#ffd75e;--white:#f7f9ff;--muted:#a9b8dd}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0,#192c70 0,#080d2b 70%);color:var(--white);font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;min-height:100vh}button,input,select{font:inherit}button{cursor:pointer;border:1px solid #405997;border-radius:9px;color:var(--white);background:#1c306a;padding:.55rem .85rem;font-weight:750;transition:filter .15s,transform .15s}button:hover:not(:disabled){filter:brightness(1.25)}button:active:not(:disabled){transform:scale(.98)}button:disabled{opacity:.35;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ffe17a;outline-offset:3px}input,select{background:#0a1434;border:1px solid #405997;border-radius:7px;color:#fff;padding:6px 8px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1600px;margin:auto;padding:12px 22px 8px}.brand{font-weight:950;font-size:clamp(23px,3.3vw,47px);font-style:italic;letter-spacing:-.045em;color:var(--gold);line-height:1;text-shadow:0 3px 0 #8d6018}.unit{text-align:center;flex:1}.unit h1{margin:0;font-size:clamp(20px,2.5vw,36px);line-height:1.15}.unit p{margin:5px 0 0;color:var(--muted);font-size:clamp(11px,1.15vw,17px)}.tools{display:flex;align-items:center;gap:7px;flex-wrap:wrap;justify-content:flex-end}.tools button{font-size:13px}.wrap{max-width:1600px;margin:auto;padding:0 22px 14px}.control{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:7px 0 10px;flex-wrap:wrap}.control .group{display:flex;align-items:center;gap:8px}.small{color:var(--muted);font-size:13px}.board{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;background:#05091d;border:1px solid #344a8a;border-radius:12px;padding:7px;box-shadow:0 12px 36px #0005}.category{display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;background:linear-gradient(160deg,#283e91,#17265d);border:1px solid #3c53a0;border-radius:5px;min-height:60px; font-weight:850;letter-spacing:.035em;font-size:clamp(11px,1.25vw,20px);text-transform:uppercase;line-height:1.15}.tile{min-height:clamp(52px,8.6vh,105px);background:linear-gradient(135deg,#1745c1,#102e91);border:1px solid #4167d5;border-radius:5px;color:var(--gold);font-size:clamp(23px,3.4vw,52px);font-weight:900;line-height:1;text-shadow:0 3px 0 #080e3c;box-shadow:inset 0 -4px 0 #091c6c}.tile.used{background:#101a36;box-shadow:none;color:#53617e;opacity:1;font-size:clamp(18px,2.5vw,35px);border-color:#202c4d;text-shadow:none}.scorehead{display:flex;align-items:center;justify-content:space-between;margin:11px 0 6px;gap:8px}.scorehead strong{font-size:14px;letter-spacing:.12em;color:var(--muted)}.teams{display:grid;grid-template-columns:repeat(var(--count,2),minmax(0,1fr));gap:8px}.team{background:linear-gradient(180deg,#16254c,#111b38);border:2px solid var(--team);border-radius:10px;padding:7px;text-align:center;min-width:0}.team.active{box-shadow:0 0 0 2px var(--team),0 0 20px color-mix(in srgb,var(--team),transparent 70%)}.team input{border:0;background:transparent;width:100%;text-align:center;font-weight:850;color:var(--team);font-size:clamp(12px,1.45vw,20px);padding:0}.score{font-weight:900;font-variant-numeric:tabular-nums;font-size:clamp(25px,3.1vw,43px);line-height:1.2}.team-actions{display:flex;justify-content:center;gap:4px;margin-top:3px}.team-actions button{padding:3px 7px;font-size:11px}.foot{display:flex;justify-content:space-between;margin-top:8px;gap:8px;font-size:12px;color:var(--muted)}.primary{background:#ffd75e;color:#15234c;border-color:#ffd75e}.good{background:#196c49;border-color:#349b6a}.bad{background:#8c2c3a;border-color:#b84955}.overlay{position:fixed;inset:0;z-index:5;background:#030719e8;display:flex;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(6px)}[hidden]{display:none!important}.modal{width:min(1120px,100%);max-height:96vh;overflow:auto;border-radius:17px;background:linear-gradient(145deg,#192d70,#101a42);border:1px solid #526bb5;box-shadow:0 24px 80px #0008;padding:clamp(16px,3vw,34px)}.modalbar{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--gold);font-weight:800}.timer{font-size:clamp(25px,4vw,45px);font-variant-numeric:tabular-nums}.timer.urgent{color:#ff878b}.progress{height:7px;background:#080f30;border-radius:20px;overflow:hidden;margin:10px 0}.progress div{height:100%;background:var(--gold);transition:width .2s}.cluetext{font-size:clamp(24px,3.6vw,48px);font-weight:780;text-align:center;line-height:1.22;margin:clamp(20px,5vh,60px) 0}.answer{background:#102246;border:1px solid #5579bb;border-left:5px solid #57dc9a;border-radius:10px;padding:16px;margin:12px 0}.answer b{color:#7bf1af;text-transform:uppercase;letter-spacing:.08em;font-size:13px}.answer p{font-size:clamp(18px,2vw,28px);margin:6px 0}.answer small{color:#c1d0ee;font-size:clamp(13px,1.3vw,18px)}.modalactions{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:12px 0}.pickteams{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin:8px 0}.pickteams button.selected{outline:2px solid var(--gold);background:#3d508c}.finalrow{display:grid;grid-template-columns:1fr 120px 130px;gap:10px;align-items:center;margin:7px 0}.finalrow input{width:100%}.center{text-align:center}.winner{font-size:clamp(28px,5vw,65px);color:var(--gold);font-weight:950}.confetti{font-size:44px;letter-spacing:14px;animation:pop .6s ease-out}@keyframes pop{from{transform:scale(.25);opacity:0}to{transform:scale(1);opacity:1}}@media(max-width:800px){header{padding:10px;flex-wrap:wrap}.unit{order:3;flex-basis:100%}.wrap{padding:0 8px 12px}.teams{grid-template-columns:repeat(min(var(--count),3),minmax(0,1fr))}.category{min-height:54px}.board{gap:3px;padding:4px}.tools button{padding:5px}.foot{flex-wrap:wrap}.control{font-size:12px}.tile{min-height:55px}.finalrow{grid-template-columns:1fr 75px 100px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+:root{color-scheme:dark;--bg:#080d2b;--panel:#101b45;--line:#293c73;--gold:#ffd75e;--white:#f7f9ff;--muted:#a9b8dd}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0,#192c70 0,#080d2b 70%);color:var(--white);font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;min-height:100vh}button,input,select{font:inherit}button{cursor:pointer;border:1px solid #405997;border-radius:9px;color:var(--white);background:#1c306a;padding:.55rem .85rem;font-weight:750;transition:filter .15s,transform .15s}button:hover:not(:disabled){filter:brightness(1.25)}button:active:not(:disabled){transform:scale(.98)}button:disabled{opacity:.35;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ffe17a;outline-offset:3px}input,select{background:#0a1434;border:1px solid #405997;border-radius:7px;color:#fff;padding:6px 8px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1600px;margin:auto;padding:12px 22px 8px}.brand{font-weight:950;font-size:clamp(23px,3.3vw,47px);font-style:italic;letter-spacing:-.045em;color:var(--gold);line-height:1;text-shadow:0 3px 0 #8d6018}.unit{text-align:center;flex:1}.unit h1{margin:0;font-size:clamp(20px,2.5vw,36px);line-height:1.15}.unit p{margin:5px 0 0;color:var(--muted);font-size:clamp(11px,1.15vw,17px)}.tools{display:flex;align-items:center;gap:7px;flex-wrap:wrap;justify-content:flex-end}.tools button{font-size:13px}.wrap{max-width:1600px;margin:auto;padding:0 22px 14px}.control{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:7px 0 10px;flex-wrap:wrap}.control .group{display:flex;align-items:center;gap:8px}.small{color:var(--muted);font-size:13px}.board{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:6px;background:#05091d;border:1px solid #344a8a;border-radius:12px;padding:7px;box-shadow:0 12px 36px #0005}.category{display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;background:linear-gradient(160deg,#283e91,#17265d);border:1px solid #3c53a0;border-radius:5px;min-height:60px; font-weight:850;letter-spacing:.035em;font-size:clamp(11px,1.25vw,20px);text-transform:uppercase;line-height:1.15}.tile{min-height:clamp(52px,8.6vh,105px);background:linear-gradient(135deg,#1745c1,#102e91);border:1px solid #4167d5;border-radius:5px;color:var(--gold);font-size:clamp(23px,3.4vw,52px);font-weight:900;line-height:1;text-shadow:0 3px 0 #080e3c;box-shadow:inset 0 -4px 0 #091c6c}.tile.used{background:#101a36;box-shadow:none;color:#53617e;opacity:1;font-size:clamp(18px,2.5vw,35px);border-color:#202c4d;text-shadow:none}.scorehead{display:flex;align-items:center;justify-content:space-between;margin:11px 0 6px;gap:8px}.scorehead strong{font-size:14px;letter-spacing:.12em;color:var(--muted)}.teams{display:grid;grid-template-columns:repeat(var(--count,2),minmax(0,1fr));gap:8px}.team{background:linear-gradient(180deg,#16254c,#111b38);border:2px solid var(--team);border-radius:10px;padding:7px;text-align:center;min-width:0}.team.active{box-shadow:0 0 0 2px var(--team),0 0 20px color-mix(in srgb,var(--team),transparent 70%)}.team input{border:0;background:transparent;width:100%;text-align:center;font-weight:850;color:var(--team);font-size:clamp(12px,1.45vw,20px);padding:0}.score{font-weight:900;font-variant-numeric:tabular-nums;font-size:clamp(25px,3.1vw,43px);line-height:1.2}.team-actions{display:flex;justify-content:center;gap:4px;margin-top:3px}.team-actions button{padding:3px 7px;font-size:11px}.foot{display:flex;justify-content:space-between;margin-top:8px;gap:8px;font-size:12px;color:var(--muted)}.primary{background:#ffd75e;color:#15234c;border-color:#ffd75e}.good{background:#196c49;border-color:#349b6a}.bad{background:#8c2c3a;border-color:#b84955}.overlay{position:fixed;inset:0;z-index:5;background:#030719e8;display:flex;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(6px)}[hidden]{display:none!important}.modal{width:min(1120px,100%);max-height:96vh;overflow:auto;border-radius:17px;background:linear-gradient(145deg,#192d70,#101a42);border:1px solid #526bb5;box-shadow:0 24px 80px #0008;padding:clamp(16px,3vw,34px)}.modalbar{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--gold);font-weight:800}.timer{font-size:clamp(25px,4vw,45px);font-variant-numeric:tabular-nums}.timer.urgent{color:#ff878b}.progress{height:7px;background:#080f30;border-radius:20px;overflow:hidden;margin:10px 0}.progress div{height:100%;background:var(--gold);transition:width .2s}.cluetext{font-size:clamp(24px,3.6vw,48px);font-weight:780;text-align:center;line-height:1.22;margin:clamp(20px,5vh,60px) 0}.answer{background:#102246;border:1px solid #5579bb;border-left:5px solid #57dc9a;border-radius:10px;padding:16px;margin:12px 0}.answer b{color:#7bf1af;text-transform:uppercase;letter-spacing:.08em;font-size:13px}.answer p{font-size:clamp(18px,2vw,28px);margin:6px 0}.answer small{color:#c1d0ee;font-size:clamp(13px,1.3vw,18px)}.modalactions{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:12px 0}.pickteams{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin:8px 0}.pickteams button.selected{outline:2px solid var(--gold);background:#3d508c}.finalrow{display:grid;grid-template-columns:1fr 120px 130px;gap:10px;align-items:center;margin:7px 0}.finalrow input{width:100%}.center{text-align:center}.winner{font-size:clamp(28px,5vw,65px);color:var(--gold);font-weight:950}.confetti{font-size:44px;letter-spacing:14px;animation:pop .6s ease-out}@keyframes pop{from{transform:scale(.25);opacity:0}to{transform:scale(1);opacity:1}}@media(max-width:800px){header{padding:10px;flex-wrap:wrap}.unit{order:3;flex-basis:100%}.wrap{padding:0 8px 12px}.teams{grid-template-columns:repeat(min(var(--count),3),minmax(0,1fr))}.category{min-height:54px}.board{gap:3px;padding:4px}.tools button{padding:5px}.foot{flex-wrap:wrap}.control{font-size:12px}.tile{min-height:55px}.finalrow{grid-template-columns:1fr 75px 100px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
 .editor-row{display:grid;grid-template-columns:75px minmax(0,1.6fr) minmax(0,1fr);gap:10px;align-items:start;margin:10px 0;padding:10px;border:1px solid #405997;border-radius:8px}.editor-row label{display:flex;flex-direction:column;gap:4px;font-weight:650;font-size:13px;color:var(--muted)}.editor-row textarea{font:inherit;font-size:15px;background:#0a1434;color:#fff;border:1px solid #405997;border-radius:7px;padding:8px;width:100%;min-height:70px;resize:vertical}.editor-row textarea:focus-visible{outline:2px solid var(--gold)}.editor-heading{color:var(--gold);margin:20px 0 8px}.editor-actions{position:sticky;bottom:0;background:#142454;padding:10px;border-radius:8px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;z-index:1}@media(max-width:650px){.editor-row{grid-template-columns:1fr}.editor-row textarea{min-height:55px}}
-@media(max-width:800px){.board{grid-template-columns:repeat(8,minmax(88px,1fr));overflow-x:auto}.category{font-size:11px}.tile{font-size:26px}}
+@media(max-width:800px){.board{grid-template-columns:repeat(9,minmax(88px,1fr));overflow-x:auto}.category{font-size:11px}.tile{font-size:26px}}
 
 .wireless-panel{border:1px solid #405997;background:#101b45;border-radius:10px;padding:10px;margin:8px 0}.wireless-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.wireless-lobby{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:12px}.wireless-lobby a{color:#b8d5ff;overflow-wrap:anywhere}.wireless-lobby #qr{background:white;color:#13234e;padding:8px;border-radius:5px;min-width:100px;text-align:center}.wireless-lobby #qr img{max-width:150px}.wireless-lobby .lobby-detail{flex:1;min-width:180px}.wireless-clue{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;color:#ffd75e;margin:12px 0;font-weight:850}.wireless-top strong{color:#ffd75e}
 </style><script defer src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script></head><body>
 <header><div class="brand">JEOPARDY!</div><div class="unit"><h1 id="title"></h1><p id="subtitle"></p></div><div class="tools"><label class="small" for="musicChoice">MUSIC</label><select id="musicChoice" aria-label="Choose music"><option value="opening">Intro music</option><option value="final">Final Jeopardy</option><option value="buzzer">Time is up</option><option value="daily">Daily Double</option></select><button id="startGame" class="primary">▶ Play music</button><button id="mainStopAudio">■ Stop music</button><button id="sound">Sound: Off</button><button id="audioSettings">Audio settings</button><button id="editQuestions">Edit questions</button><button id="fullscreen">Full screen</button><button id="reset">Reset</button></div></header>
 <main class="wrap"><div class="control"><div class="group"><span class="small">TEAMS</span><button id="minus" aria-label="Remove team">−</button><strong id="teamCount">2</strong><button id="plus" aria-label="Add team">+</button></div><div class="group"><label class="small" for="seconds">CLUE TIMER</label><select id="seconds"><option selected>7</option><option>15</option><option>20</option><option>30</option><option>45</option><option>60</option></select><span class="small">sec</span></div><div class="group"><span class="small" id="remaining"></span><button id="final" class="primary">Final Jeopardy</button></div></div>
-<section class="wireless-panel"><div class="wireless-top"><strong>📱 WIRELESS BUZZERS</strong><button id="createRoom" class="primary" disabled>Create room</button><button id="endRoom" disabled>End room</button><span class="small" id="wirelessStatus" role="status">Loading wireless controls…</span></div><div id="wirelessLobby" class="wireless-lobby" hidden><div id="qr" aria-label="Scan to join"></div><div class="lobby-detail"><strong>Scan the QR code with one phone per team.</strong><div class="small">Room: <span id="roomCode"></span></div><p><a id="joinLink" target="_blank" rel="noopener"></a> <button id="copyJoin">Copy link</button></p><p id="wirelessMembers" class="small"></p></div></div></section><div id="board" class="board" aria-label="Game board"></div><div class="scorehead"><strong>SCOREBOARD · SELECT A TEAM</strong><span class="small" id="turn"></span></div><div class="teams" id="teams"></div><div class="foot"><span>Think • Connect • Compete · Round 2 · 40 clues · self-contained</span><span>Host controls scoring · Click team names to edit · Scores saved on this device</span></div></main>
+<section class="wireless-panel"><div class="wireless-top"><strong>📱 WIRELESS BUZZERS</strong><button id="createRoom" class="primary" disabled>Create room</button><button id="endRoom" disabled>End room</button><span class="small" id="wirelessStatus" role="status">Loading wireless controls…</span></div><div id="wirelessLobby" class="wireless-lobby" hidden><div id="qr" aria-label="Scan to join"></div><div class="lobby-detail"><strong>Scan the QR code with one phone per team.</strong><div class="small">Room: <span id="roomCode"></span></div><p><a id="joinLink" target="_blank" rel="noopener"></a> <button id="copyJoin">Copy link</button></p><p id="wirelessMembers" class="small"></p></div></div></section><div id="board" class="board" aria-label="Game board"></div><div class="scorehead"><strong>SCOREBOARD · SELECT A TEAM</strong><span class="small" id="turn"></span></div><div class="teams" id="teams"></div><div class="foot"><span>Think • Connect • Compete · Round 3 · 45 clues · self-contained</span><span>Host controls scoring · Click team names to edit · Scores saved on this device</span></div></main>
 <div class="overlay" id="clueOverlay" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="clueText"><div class="modalbar"><span id="clueLabel"></span><span class="timer" id="clock">7</span></div><div class="progress"><div id="bar"></div></div><div id="wagerBlock" class="center" hidden><h2>Daily Double!</h2><p>Only the selected team answers. Enter a wager before viewing the clue.</p><label>Wager: <input id="dailyWager" type="number" min="0" value="100" style="width:110px"></label> <button id="dailyStart" class="primary">Start clue</button></div><div id="clueBody"><div class="cluetext" id="clueText"></div><div class="answer" id="answerPanel" hidden><b>Suggested answer</b><p id="answerText"></p><small id="evidence"></small></div><div class="center" id="respondingTeam" style="font-size:clamp(16px,2vw,24px);font-weight:850;color:var(--gold)" aria-live="polite"></div><div class="center small" id="transferLabel">Choose another team to give them a fresh countdown.</div><div id="answerTeams" class="pickteams"></div><div id="wirelessClue" class="wireless-clue" hidden><span id="wirelessClueStatus" role="status"></span><button id="rearmBuzz">Reopen buzzers</button></div><div class="modalactions"><button id="pause">Pause timer</button><button id="reveal" class="primary">Reveal answer</button><button id="correct" class="good" disabled>Correct +</button><button id="incorrect" class="bad" disabled>Incorrect −</button><button id="pass">No score / close</button></div><div class="center small" id="clueNote" aria-live="polite"></div></div></section></div>
 <div class="overlay" id="finalOverlay" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="finalHeading"><div class="modalbar"><span>FINAL JEOPARDY</span><button id="finalClose">Close</button></div><h2 class="center" id="finalHeading"></h2><div id="finalContent"></div></section></div>
 <div class="overlay" id="audioOverlay" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="audioHeading"><div class="modalbar"><span id="audioHeading">GAME SHOW AUDIO</span><button id="audioClose">Close</button></div><p>Your four supplied Jeopardy tracks are permanently embedded. They load automatically each time. You can optionally choose temporary replacement files here.</p><div id="audioRows"></div><div class="modalactions"><button id="stopAudio">Stop preview</button><button id="restoreAudio">Restore embedded tracks</button></div><p class="small">Use audio you have permission to use. Final Jeopardy always ends after 30 seconds, regardless of track length.</p></section></div><div class="overlay" id="editorOverlay" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="editorHeading"><div class="modalbar"><span id="editorHeading">TEACHER · QUESTION EDITOR</span><button id="editorClose">Cancel / close</button></div><p>Review and edit each question and answer. Changes saved here are stored on this browser when available. Download an updated index.html to carry your edits to GitHub or another computer. All audio and questions stay embedded.</p><div id="editorRows"></div><div class="editor-actions"><button id="editorSave" class="primary">Save changes</button><button id="editorExport">Save & download index.html</button><button id="editorRestore">Restore original questions</button><span class="small" id="editorStatus" role="status"></span></div></section></div>
 <script id="questionBank" type="application/json">{
-  "title": "Family Jeopardy — Round 2",
-  "subtitle": "Anime • Math • ELA • Music • Bible • Poetry • Astronomy • Marvel",
+  "title": "Family Jeopardy — Round 3",
+  "subtitle": "Anime • Math • ELA • Music • Bible • Poetry • Astronomy • Marvel • Mythology",
   "categories": [
     {
       "name": "Anime & Cartoons",
       "clues": [
         {
           "points": 100,
-          "question": "This underwater cartoon character lives in a pineapple and works at the Krusty Krab.",
-          "answer": "SpongeBob SquarePants",
-          "evidence": "The series premiered in 1999."
+          "question": "In Avatar: The Last Airbender, which element can Aang bend before learning the other three?",
+          "answer": "Air",
+          "evidence": "He was raised by the Air Nomads."
         },
         {
           "points": 200,
-          "question": "In Naruto, this village is Naruto Uzumaki’s home.",
-          "answer": "Hidden Leaf Village",
-          "evidence": "Accept Konohagakure or Konoha."
+          "question": "In Dragon Ball Z, what is the name of Goku’s eldest son?",
+          "answer": "Gohan",
+          "evidence": "His younger brother is Goten."
         },
         {
           "points": 300,
-          "question": "In One Piece, this pirate captain dreams of becoming King of the Pirates.",
-          "answer": "Monkey D. Luffy",
-          "evidence": "Accept Luffy."
+          "question": "In The Proud Family, what is the first name of the teenage main character?",
+          "answer": "Penny",
+          "evidence": "Penny Proud."
         },
         {
           "points": 400,
-          "question": "In Demon Slayer, what is the name of Tanjiro Kamado’s younger sister, who becomes a demon?",
-          "answer": "Nezuko Kamado",
-          "evidence": "Accept Nezuko."
+          "question": "In Fullmetal Alchemist, what are the first names of the two Elric brothers?",
+          "answer": "Edward and Alphonse",
+          "evidence": "Accept Ed and Al."
         },
         {
           "points": 500,
-          "question": "In the 1990s cartoon Recess, this fourth-grader is known for his backward red baseball cap and leadership of the gang.",
-          "answer": "T. J. Detweiler",
-          "evidence": "Accept T.J. or Theodore Jasper Detweiler."
+          "question": "In Cowboy Bebop, what is the name of the spaceship captained by Jet Black?",
+          "answer": "Bebop",
+          "evidence": "Spike Spiegel and the crew travel aboard it."
         }
       ]
     },
@@ -58,33 +58,33 @@
       "clues": [
         {
           "points": 100,
-          "question": "What is the square root of 144?",
-          "answer": "12",
-          "evidence": "12 × 12 = 144. The square root symbol refers to the nonnegative root."
+          "question": "What is 15% of 240?",
+          "answer": "36",
+          "evidence": "0.15 × 240 = 36."
         },
         {
           "points": 200,
-          "question": "What is the value of 2³ × 2²?",
-          "answer": "32",
-          "evidence": "When multiplying powers with the same base, add the exponents: 2⁵ = 32."
+          "question": "What is the median of 4, 7, 9, 12 and 18?",
+          "answer": "9",
+          "evidence": "The middle value in the ordered set."
         },
         {
           "points": 300,
-          "question": "A jacket costs $80 and is discounted by 30%. What is the sale price before tax?",
-          "answer": "$56",
-          "evidence": "80 × 0.70 = 56."
+          "question": "A right triangle has legs of 9 and 12 units. How long is its hypotenuse?",
+          "answer": "15 units",
+          "evidence": "9² + 12² = 225; √225 = 15."
         },
         {
           "points": 400,
-          "question": "What is the area of a circle with a radius of 7 units, expressed exactly in terms of π?",
-          "answer": "49π square units",
-          "evidence": "A = πr²."
+          "question": "Find the slope of the line through (2, 3) and (6, 11).",
+          "answer": "2",
+          "evidence": "(11 − 3)/(6 − 2) = 2."
         },
         {
           "points": 500,
-          "question": "Solve the system: 2x + y = 11 and x − y = 1. Give both values.",
-          "answer": "x = 4, y = 3",
-          "evidence": "Add the equations to obtain 3x = 12."
+          "question": "Factor x² − 9x + 20 completely.",
+          "answer": "(x − 4)(x − 5)",
+          "evidence": "The factors multiply to 20 and add to −9."
         }
       ]
     },
@@ -93,33 +93,33 @@
       "clues": [
         {
           "points": 100,
-          "question": "What do we call the main character of a story?",
-          "answer": "Protagonist",
-          "evidence": "The protagonist is not necessarily a hero."
+          "question": "What is the term for a lesson or central message conveyed by a literary work?",
+          "answer": "Theme",
+          "evidence": "A theme is a broader insight, not merely a topic."
         },
         {
           "points": 200,
-          "question": "A narrator who tells a story using “I” and “me” uses this point of view.",
-          "answer": "First person",
-          "evidence": "First-person narration."
+          "question": "What type of conflict involves a character struggling with their own thoughts or feelings?",
+          "answer": "Character versus self",
+          "evidence": "Accept internal conflict."
         },
         {
           "points": 300,
-          "question": "This persuasive appeal uses facts, evidence and reasoning.",
-          "answer": "Logos",
-          "evidence": "An appeal to logic."
+          "question": "A writer cites a respected expert to establish credibility. Which rhetorical appeal is this?",
+          "answer": "Ethos",
+          "evidence": "Ethos appeals to credibility or character."
         },
         {
           "points": 400,
-          "question": "What is the term for hints that suggest what may happen later in a story?",
-          "answer": "Foreshadowing",
-          "evidence": "Foreshadowing prepares readers for later developments."
+          "question": "What is the term for the contrast between what a character knows and what the audience knows, creating a different understanding of events?",
+          "answer": "Dramatic irony",
+          "evidence": "The audience has information the character lacks."
         },
         {
           "points": 500,
-          "question": "What type of character undergoes a significant internal change during a story?",
-          "answer": "Dynamic character",
-          "evidence": "A static character does not undergo a significant internal change."
+          "question": "What is the term for a word’s emotional or cultural associations beyond its literal definition?",
+          "answer": "Connotation",
+          "evidence": "Denotation is the literal meaning."
         }
       ]
     },
@@ -128,33 +128,33 @@
       "clues": [
         {
           "points": 100,
-          "question": "This singer released the hit single “Crazy in Love” in 2003.",
-          "answer": "Beyoncé",
-          "evidence": "Featuring Jay-Z."
+          "question": "Which singer released the 2011 hit “Rolling in the Deep”?",
+          "answer": "Adele",
+          "evidence": "From the album 21."
         },
         {
           "points": 200,
-          "question": "This rapper released the 1994 album Illmatic.",
-          "answer": "Nas",
-          "evidence": "His debut studio album."
+          "question": "Which rapper released the 2014 album 2014 Forest Hills Drive?",
+          "answer": "J. Cole",
+          "evidence": "His third studio album."
         },
         {
           "points": 300,
-          "question": "This Jamaican artist released the 2005 hit “Welcome to Jamrock.”",
-          "answer": "Damian Marley",
-          "evidence": "Accept Damian “Jr. Gong” Marley."
+          "question": "Which Jamaican dancehall artist released “Get Busy” in 2003?",
+          "answer": "Sean Paul",
+          "evidence": "From Dutty Rock."
         },
         {
           "points": 400,
-          "question": "This duo released the 2003 double album Speakerboxxx/The Love Below.",
-          "answer": "OutKast",
-          "evidence": "André 3000 and Big Boi."
+          "question": "Which artist released the 1998 album The Miseducation of Lauryn Hill?",
+          "answer": "Lauryn Hill",
+          "evidence": "Her debut solo studio album."
         },
         {
           "points": 500,
-          "question": "This artist released the 2022 album Mr. Morale & the Big Steppers.",
-          "answer": "Kendrick Lamar",
-          "evidence": "His fifth studio album."
+          "question": "Which Nigerian singer released the 2020 album Made in Lagos?",
+          "answer": "Wizkid",
+          "evidence": "The album includes “Essence.”"
         }
       ]
     },
@@ -163,33 +163,33 @@
       "clues": [
         {
           "points": 100,
-          "question": "Who led the Israelites out of Egypt in the Book of Exodus?",
-          "answer": "Moses",
-          "evidence": "Exodus 3–14."
+          "question": "According to Genesis, who built an ark before the great flood?",
+          "answer": "Noah",
+          "evidence": "Genesis 6–9."
         },
         {
           "points": 200,
-          "question": "Which man was swallowed by a great fish after fleeing his mission?",
-          "answer": "Jonah",
-          "evidence": "Jonah 1–2."
+          "question": "Which disciple denied knowing Jesus three times before the rooster crowed?",
+          "answer": "Peter",
+          "evidence": "Matthew 26:69–75."
         },
         {
           "points": 300,
-          "question": "Which king asked God for wisdom rather than riches or a long life?",
-          "answer": "Solomon",
-          "evidence": "1 Kings 3:5–14."
+          "question": "Which woman told Naomi that Naomi’s people would be her people?",
+          "answer": "Ruth",
+          "evidence": "Ruth 1:16."
         },
         {
           "points": 400,
-          "question": "Which woman became queen of Persia and helped save her people?",
-          "answer": "Esther",
-          "evidence": "Esther 4–8."
+          "question": "Who interpreted Pharaoh’s dreams about seven healthy cows and seven thin cows?",
+          "answer": "Joseph",
+          "evidence": "Genesis 41."
         },
         {
           "points": 500,
-          "question": "Which prophet confronted King David using a parable about a poor man’s lamb?",
-          "answer": "Nathan",
-          "evidence": "2 Samuel 12:1–13."
+          "question": "Which judge of Israel defeated the Midianites with only 300 men?",
+          "answer": "Gideon",
+          "evidence": "Judges 7."
         }
       ]
     },
@@ -198,33 +198,33 @@
       "clues": [
         {
           "points": 100,
-          "question": "What is a group of lines in a poem called?",
-          "answer": "Stanza",
-          "evidence": "Similar to a paragraph in prose."
+          "question": "What poetic device compares two things using “like” or “as”?",
+          "answer": "Simile",
+          "evidence": "An explicit comparison."
         },
         {
           "points": 200,
-          "question": "The phrase “silver seas shimmer softly” repeats the initial S sound. Name the poetic device.",
-          "answer": "Alliteration",
-          "evidence": "Repetition of initial consonant sounds."
+          "question": "What device gives human qualities to a nonhuman thing, as in “the wind whispered”?",
+          "answer": "Personification",
+          "evidence": "Human actions or attributes are assigned to something nonhuman."
         },
         {
           "points": 300,
-          "question": "What traditional poetic form consists of 14 lines?",
-          "answer": "Sonnet",
-          "evidence": "Traditional English and Italian sonnets contain 14 lines."
+          "question": "What is a pair of consecutive lines of verse called?",
+          "answer": "Couplet",
+          "evidence": "The lines often rhyme, but do not have to."
         },
         {
           "points": 400,
-          "question": "This poet wrote the poem “Still I Rise,” published in 1978.",
-          "answer": "Maya Angelou",
-          "evidence": "From And Still I Rise."
+          "question": "Which Harlem Renaissance poet wrote “The Negro Speaks of Rivers”?",
+          "answer": "Langston Hughes",
+          "evidence": "The poem was first published in 1921."
         },
         {
           "points": 500,
-          "question": "What is the poetic device in which a sentence continues across a line break without a grammatical pause?",
-          "answer": "Enjambment",
-          "evidence": "The syntax flows into the next line."
+          "question": "What is the name for a deliberate pause within a line of poetry?",
+          "answer": "Caesura",
+          "evidence": "Accept medial pause if clearly explained."
         }
       ]
     },
@@ -233,33 +233,33 @@
       "clues": [
         {
           "points": 100,
-          "question": "Which planet is known as the Red Planet?",
-          "answer": "Mars",
-          "evidence": "Iron oxide on the surface gives it a reddish appearance."
+          "question": "Which planet is closest to the Sun?",
+          "answer": "Mercury",
+          "evidence": "It is the innermost planet."
         },
         {
           "points": 200,
-          "question": "What is the name of the galaxy containing our solar system?",
-          "answer": "Milky Way",
-          "evidence": "Our Sun lies within the Milky Way."
+          "question": "What force keeps planets in orbit around the Sun?",
+          "answer": "Gravity",
+          "evidence": "Gravitational attraction supplies the centripetal acceleration."
         },
         {
           "points": 300,
-          "question": "A light-year is a unit of what physical quantity?",
-          "answer": "Distance",
-          "evidence": "The distance light travels in one year."
+          "question": "What is the name of the explosion that can occur when a massive star reaches the end of its life?",
+          "answer": "Supernova",
+          "evidence": "Core-collapse supernovae occur in massive stars."
         },
         {
           "points": 400,
-          "question": "What is the name of the boundary around a black hole beyond which light cannot escape to distant observers?",
-          "answer": "Event horizon",
-          "evidence": "Not the singularity."
+          "question": "Which moon of Saturn is known for its thick nitrogen-rich atmosphere?",
+          "answer": "Titan",
+          "evidence": "It is Saturn’s largest moon."
         },
         {
           "points": 500,
-          "question": "What is the name for the change in observed wavelength caused by relative motion between a source and an observer?",
-          "answer": "Doppler effect",
-          "evidence": "Accept Doppler shift. It can produce redshift or blueshift."
+          "question": "What process powers the Sun by combining hydrogen nuclei into helium?",
+          "answer": "Nuclear fusion",
+          "evidence": "In the Sun, the proton–proton chain is the dominant pathway."
         }
       ]
     },
@@ -268,49 +268,84 @@
       "clues": [
         {
           "points": 100,
-          "question": "What is the real name of the original Iron Man in the Marvel Cinematic Universe?",
-          "answer": "Tony Stark",
-          "evidence": "Accept Anthony Stark."
+          "question": "What is the real name of the original Captain America?",
+          "answer": "Steve Rogers",
+          "evidence": "Accept Steven Rogers."
         },
         {
           "points": 200,
-          "question": "What fictional African nation is home to Black Panther?",
-          "answer": "Wakanda",
-          "evidence": "The home of T’Challa."
+          "question": "In Guardians of the Galaxy, which tree-like character is famous for saying his own name?",
+          "answer": "Groot",
+          "evidence": "Accept Baby Groot."
         },
         {
           "points": 300,
-          "question": "What is the name of Thor’s hammer, which can be lifted by those deemed worthy?",
-          "answer": "Mjolnir",
-          "evidence": "Accept Mjölnir."
+          "question": "In the MCU, which metal is used to make Captain America’s original shield?",
+          "answer": "Vibranium",
+          "evidence": "The MCU shield differs from some comic-book versions."
         },
         {
           "points": 400,
-          "question": "In Avengers: Infinity War, which Infinity Stone does Doctor Strange protect?",
-          "answer": "Time Stone",
-          "evidence": "Kept in the Eye of Agamotto."
+          "question": "In Black Panther, what is the birth name of Erik Killmonger?",
+          "answer": "N’Jadaka",
+          "evidence": "Accept Njadaka."
         },
         {
           "points": 500,
-          "question": "In the 2021 MCU series Loki, what does the TVA stand for?",
-          "answer": "Time Variance Authority",
-          "evidence": "The organization monitoring timelines."
+          "question": "In WandaVision, what is the name of the fictional New Jersey town where Wanda creates her reality?",
+          "answer": "Westview",
+          "evidence": "The town is enclosed in the Hex."
+        }
+      ]
+    },
+    {
+      "name": "Mythology: Gods & Goddesses",
+      "clues": [
+        {
+          "points": 100,
+          "question": "In Greek mythology, which goddess is associated with wisdom and is the patron deity of Athens?",
+          "answer": "Athena",
+          "evidence": "Greek tradition; often depicted with an owl."
+        },
+        {
+          "points": 200,
+          "question": "In Roman mythology, which god rules the sea and is associated with a trident?",
+          "answer": "Neptune",
+          "evidence": "The Roman counterpart of Poseidon."
+        },
+        {
+          "points": 300,
+          "question": "In ancient Egyptian religion, which jackal-associated deity is linked with embalming and the protection of the dead?",
+          "answer": "Anubis",
+          "evidence": "Ancient Egyptian funerary deity; accept Anpu."
+        },
+        {
+          "points": 400,
+          "question": "In Yoruba religious tradition, which orisha is associated with thunder and lightning?",
+          "answer": "Shango",
+          "evidence": "Accept Ṣàngó, Sango or Chango."
+        },
+        {
+          "points": 500,
+          "question": "In Yoruba religious tradition, which orisha is associated with the Osun River, fresh water and fertility?",
+          "answer": "Oshun",
+          "evidence": "Accept Ọ̀ṣun, Osun or Ochún. Yoruba tradition remains a living religion."
         }
       ]
     }
   ],
   "final": {
-    "category": "Astronomy & Mythology",
-    "question": "This largest planet in our solar system is named for the king of the Roman gods. Its most famous atmospheric feature is the Great Red Spot. Name the planet.",
-    "answer": "Jupiter",
-    "evidence": "Jupiter is the largest planet in the solar system."
+    "category": "Poetry & Mythology",
+    "question": "In Greek mythology, this legendary musician descended into the underworld to retrieve his wife Eurydice. Name him.",
+    "answer": "Orpheus",
+    "evidence": "His music was said to move even the rulers of the underworld."
   }
 }</script><script>
 'use strict';
 const originalMarkup='<!doctype html>\n'+document.documentElement.outerHTML;
-const game=JSON.parse(document.getElementById('questionBank').textContent); if(!game||game.categories?.length!==8||game.categories.some(c=>c.clues.length!==5)){document.body.textContent='The embedded question bank is invalid. Replace this HTML file with the original download.';throw new Error('Invalid question file');}
-const musicPool=[[["This singer released the hit single “Crazy in Love” in 2003.", "Beyoncé", "Featuring Jay-Z."], ["This singer released the hit “Umbrella” in 2007.", "Rihanna", "Featuring Jay-Z."], ["This singer released the 2016 album Lemonade.", "Beyoncé", "Her sixth solo studio album."]], [["This rapper released the 1994 album Illmatic.", "Nas", "His debut studio album."], ["This rapper released the 1995 album Me Against the World.", "Tupac Shakur", "Accept 2Pac."], ["This rapper released the 1994 album Ready to Die.", "The Notorious B.I.G.", "Accept Biggie Smalls."]], [["This Jamaican artist released the 2005 hit “Welcome to Jamrock.”", "Damian Marley", "Accept Damian “Jr. Gong” Marley."], ["This Jamaican singer had a major international hit with “Angel” in 2001.", "Shaggy", "Featuring Rayvon."], ["This Jamaican dancehall artist released the 2003 song “Pon de River, Pon de Bank.”", "Elephant Man", "Accept Elephant Man."]], [["This duo released the 2003 double album Speakerboxxx/The Love Below.", "OutKast", "André 3000 and Big Boi."], ["This neo-soul singer released the 1997 album Baduizm.", "Erykah Badu", "Her debut studio album."], ["This singer released the 2000 album Voodoo.", "D’Angelo", "His second studio album."]], [["This artist released the 2022 album Mr. Morale & the Big Steppers.", "Kendrick Lamar", "His fifth studio album."], ["This artist released the 2022 album SOS, featuring “Kill Bill.”", "SZA", "Her second studio album."], ["This Nigerian artist released the 2020 album Twice as Tall.", "Burna Boy", "The album won Best Global Music Album at the Grammys."]]];
-const musicKey='family-jeopardy:round2:music';
+const game=JSON.parse(document.getElementById('questionBank').textContent); if(!game||game.categories?.length!==9||game.categories.some(c=>c.clues.length!==5)){document.body.textContent='The embedded question bank is invalid. Replace this HTML file with the original download.';throw new Error('Invalid question file');}
+const musicPool=[[["Which singer released the 2011 hit “Rolling in the Deep”?", "Adele", "From the album 21."], ["Which artist released the 2016 hit “One Dance”?", "Drake", "Featuring Wizkid and Kyla."], ["Which singer released the 2004 hit “Yeah!” featuring Lil Jon and Ludacris?", "Usher", "From the album Confessions."], ["Which group released “No Scrubs” in 1999?", "TLC", "From the album FanMail."]], [["Which rapper released the 2014 album 2014 Forest Hills Drive?", "J. Cole", "His third studio album."], ["Which rapper released the 2001 album The Blueprint?", "Jay-Z", "Accept JAY-Z."], ["Which rapper released the 2002 album The Eminem Show?", "Eminem", "His fourth studio album."], ["Which rapper released the 2006 album Food & Liquor?", "Lupe Fiasco", "His debut studio album."]], [["Which Jamaican dancehall artist released “Get Busy” in 2003?", "Sean Paul", "From Dutty Rock."], ["Which Jamaican artist had a hit with “Who Am I (Sim Simma)” in the late 1990s?", "Beenie Man", "From Many Moods of Moses."], ["Which Jamaican artist released “Toast” in 2018?", "Koffee", "Later included on her EP Rapture."], ["Which Jamaican singer released the song “No Letting Go” in 2002?", "Wayne Wonder", "The song became an international hit in 2003."]], [["Which artist released the 1998 album The Miseducation of Lauryn Hill?", "Lauryn Hill", "Her debut solo studio album."], ["Which group released the 1996 album The Score?", "Fugees", "Lauryn Hill, Wyclef Jean and Pras."], ["Which artist released the 2001 album Songs in A Minor?", "Alicia Keys", "Her debut studio album."], ["Which singer released the 1994 album My Life?", "Mary J. Blige", "Her second studio album."]], [["Which Nigerian singer released the 2020 album Made in Lagos?", "Wizkid", "The album includes “Essence.”"], ["Which Nigerian singer released the 2022 song “Calm Down,” later remixed with Selena Gomez?", "Rema", "From his album Rave & Roses."], ["Which Nigerian singer released the 2020 album Celia?", "Tiwa Savage", "Her third studio album."], ["Which South African singer released “Water” in 2023?", "Tyla", "Her international breakthrough single."]]];
+const musicKey='family-jeopardy:round3:music';
 function randomMusic(){return musicPool.map((tier,i)=>{const [question,answer,evidence]=tier[Math.floor(Math.random()*tier.length)];return {points:(i+1)*100,question,answer,evidence};});}
 function loadMusic(){try{const saved=JSON.parse(localStorage.getItem(musicKey));if(Array.isArray(saved)&&saved.length===5&&saved.every((q,i)=>q.points===(i+1)*100&&q.question&&q.answer&&typeof q.evidence==='string'))return saved;}catch(e){}return null;}
 function storeMusic(clues){try{localStorage.setItem(musicKey,JSON.stringify(clues));}catch(e){}}
