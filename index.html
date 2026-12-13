@@ -10,10 +10,197 @@
 <div id="board" class="board" aria-label="Game board"></div><div class="scorehead"><strong>SCOREBOARD · SELECT A TEAM</strong><span class="small" id="turn"></span></div><div class="teams" id="teams"></div><div class="foot"><span>Think • Connect • Compete</span><span>Host controls scoring · Click team names to edit · Scores saved on this device</span></div></main>
 <div class="overlay" id="clueOverlay" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="clueText"><div class="modalbar"><span id="clueLabel"></span><span class="timer" id="clock">7</span></div><div class="progress"><div id="bar"></div></div><div id="wagerBlock" class="center" hidden><h2>Daily Double!</h2><p>Only the selected team answers. Enter a wager before viewing the clue.</p><label>Wager: <input id="dailyWager" type="number" min="0" value="100" style="width:110px"></label> <button id="dailyStart" class="primary">Start clue</button></div><div id="clueBody"><div class="cluetext" id="clueText"></div><div class="answer" id="answerPanel" hidden><b>Suggested answer</b><p id="answerText"></p><small id="evidence"></small></div><div class="center" id="respondingTeam" style="font-size:clamp(16px,2vw,24px);font-weight:850;color:var(--gold)" aria-live="polite"></div><div class="center small" id="transferLabel">Choose another team to give them a fresh countdown.</div><div id="answerTeams" class="pickteams"></div><div class="modalactions"><button id="pause">Pause timer</button><button id="reveal" class="primary">Reveal answer</button><button id="correct" class="good" disabled>Correct +</button><button id="incorrect" class="bad" disabled>Incorrect −</button><button id="pass">No score / close</button></div><div class="center small" id="clueNote" aria-live="polite"></div></div></section></div>
 <div class="overlay" id="finalOverlay" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="finalHeading"><div class="modalbar"><span>FINAL JEOPARDY</span><button id="finalClose">Close</button></div><h2 class="center" id="finalHeading"></h2><div id="finalContent"></div></section></div>
-<div class="overlay" id="audioOverlay" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="audioHeading"><div class="modalbar"><span id="audioHeading">GAME SHOW AUDIO</span><button id="audioClose">Close</button></div><p>Your four supplied Jeopardy tracks are permanently embedded. They load automatically each time. You can optionally choose temporary replacement files here.</p><div id="audioRows"></div><div class="modalactions"><button id="stopAudio">Stop preview</button><button id="restoreAudio">Restore embedded tracks</button></div><p class="small">Use audio you have permission to use. Final Jeopardy always ends after 30 seconds, regardless of track length.</p></section></div><div class="overlay" id="editorOverlay" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="editorHeading"><div class="modalbar"><span id="editorHeading">TEACHER · QUESTION EDITOR</span><button id="editorClose">Cancel / close</button></div><p>Review and edit each question and answer. Changes saved here are stored on this browser when available. Download questions.js to carry your edits to GitHub or another computer. The paragraph reference is retained unless you edit it.</p><div id="editorRows"></div><div class="editor-actions"><button id="editorSave" class="primary">Save changes</button><button id="editorExport">Save & download questions.js</button><button id="editorRestore">Restore original questions</button><span class="small" id="editorStatus" role="status"></span></div></section></div>
-<script src="questions.js"></script><script>
+<div class="overlay" id="audioOverlay" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="audioHeading"><div class="modalbar"><span id="audioHeading">GAME SHOW AUDIO</span><button id="audioClose">Close</button></div><p>Your four supplied Jeopardy tracks are permanently embedded. They load automatically each time. You can optionally choose temporary replacement files here.</p><div id="audioRows"></div><div class="modalactions"><button id="stopAudio">Stop preview</button><button id="restoreAudio">Restore embedded tracks</button></div><p class="small">Use audio you have permission to use. Final Jeopardy always ends after 30 seconds, regardless of track length.</p></section></div><div class="overlay" id="editorOverlay" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="editorHeading"><div class="modalbar"><span id="editorHeading">TEACHER · QUESTION EDITOR</span><button id="editorClose">Cancel / close</button></div><p>Review and edit each question and answer. Changes saved here are stored on this browser when available. Download an updated index.html to carry your edits to GitHub or another computer. All audio and questions stay embedded.</p><div id="editorRows"></div><div class="editor-actions"><button id="editorSave" class="primary">Save changes</button><button id="editorExport">Save & download index.html</button><button id="editorRestore">Restore original questions</button><span class="small" id="editorStatus" role="status"></span></div></section></div>
+<script id="questionBank" type="application/json">{
+  "title": "Family Jeopardy",
+  "subtitle": "Anime • Math • ELA • Music • Bible",
+  "categories": [
+    {
+      "name": "Anime & Cartoons",
+      "clues": [
+        {
+          "points": 100,
+          "question": "This yellow electric-type Pokémon is Ash Ketchum’s best-known companion.",
+          "answer": "Pikachu",
+          "evidence": "Pokémon"
+        },
+        {
+          "points": 200,
+          "question": "In Dragon Ball Z, this Saiyan is Goku’s longtime rival and the prince of his people.",
+          "answer": "Vegeta",
+          "evidence": "Accept Prince Vegeta."
+        },
+        {
+          "points": 300,
+          "question": "These three sisters in Townsville were created using sugar, spice, everything nice and Chemical X.",
+          "answer": "The Powerpuff Girls",
+          "evidence": "Blossom, Bubbles and Buttercup."
+        },
+        {
+          "points": 400,
+          "question": "In Avatar: The Last Airbender, this nation is the home of Prince Zuko.",
+          "answer": "The Fire Nation",
+          "evidence": "Zuko is the son of Fire Lord Ozai."
+        },
+        {
+          "points": 500,
+          "question": "In Fullmetal Alchemist: Brotherhood, these two brothers search for a way to restore their bodies after a failed alchemy experiment.",
+          "answer": "Edward and Alphonse Elric",
+          "evidence": "Accept the Elric brothers."
+        }
+      ]
+    },
+    {
+      "name": "Math Concepts",
+      "clues": [
+        {
+          "points": 100,
+          "question": "What is 25% of 80?",
+          "answer": "20",
+          "evidence": "80 × 0.25 = 20."
+        },
+        {
+          "points": 200,
+          "question": "What is the name of the middle value in an ordered data set?",
+          "answer": "Median",
+          "evidence": "For an even number of values, average the two middle values."
+        },
+        {
+          "points": 300,
+          "question": "Solve for x: 3x − 7 = 14.",
+          "answer": "x = 7",
+          "evidence": "3x = 21."
+        },
+        {
+          "points": 400,
+          "question": "A right triangle has legs measuring 6 and 8 units. What is the length of its hypotenuse?",
+          "answer": "10 units",
+          "evidence": "6² + 8² = 100; √100 = 10."
+        },
+        {
+          "points": 500,
+          "question": "What is the slope of a line passing through (2, 3) and (6, 11)?",
+          "answer": "2",
+          "evidence": "(11 − 3) ÷ (6 − 2) = 2."
+        }
+      ]
+    },
+    {
+      "name": "ELA Concepts",
+      "clues": [
+        {
+          "points": 100,
+          "question": "What literary device compares two things using “like” or “as”?",
+          "answer": "Simile",
+          "evidence": "Example: as quick as lightning."
+        },
+        {
+          "points": 200,
+          "question": "What term describes the main message or insight about life conveyed by a literary text?",
+          "answer": "Theme",
+          "evidence": "A theme is a message, not merely a topic."
+        },
+        {
+          "points": 300,
+          "question": "What literary device gives a nonhuman thing a human quality, as in “the wind whispered”?",
+          "answer": "Personification",
+          "evidence": "A human action is attributed to the wind."
+        },
+        {
+          "points": 400,
+          "question": "What type of irony occurs when the audience knows something a character does not?",
+          "answer": "Dramatic irony",
+          "evidence": "Distinct from verbal irony and situational irony."
+        },
+        {
+          "points": 500,
+          "question": "What term describes an indirect reference to a well-known person, event, story or work, such as calling someone a modern-day Romeo?",
+          "answer": "Allusion",
+          "evidence": "Romeo refers to Shakespeare’s Romeo and Juliet."
+        }
+      ]
+    },
+    {
+      "name": "Music & Culture",
+      "clues": [
+        {
+          "points": 100,
+          "question": "This artist released the 1998 album The Miseducation of Lauryn Hill.",
+          "answer": "Lauryn Hill",
+          "evidence": "Accept Ms. Lauryn Hill."
+        },
+        {
+          "points": 200,
+          "question": "J. Cole named this 2014 album after the address of his childhood home in Fayetteville, North Carolina.",
+          "answer": "2014 Forest Hills Drive",
+          "evidence": "Accept Forest Hills Drive."
+        },
+        {
+          "points": 300,
+          "question": "This Jamaican dancehall artist released the 2002 album Dutty Rock, which includes “Get Busy.”",
+          "answer": "Sean Paul",
+          "evidence": "Dutty Rock was released in 2002."
+        },
+        {
+          "points": 400,
+          "question": "Lupe Fiasco’s 2006 single about a young skateboarder has this two-word title.",
+          "answer": "Kick, Push",
+          "evidence": "Accept Kick Push."
+        },
+        {
+          "points": 500,
+          "question": "J. Cole released this 2018 album with a three-letter title that he explained has multiple meanings, including Kids on Drugs.",
+          "answer": "KOD",
+          "evidence": "Accept K.O.D."
+        }
+      ]
+    },
+    {
+      "name": "Bible Knowledge",
+      "clues": [
+        {
+          "points": 100,
+          "question": "Who built an ark before the great flood?",
+          "answer": "Noah",
+          "evidence": "Genesis 6–9."
+        },
+        {
+          "points": 200,
+          "question": "Who defeated Goliath with a sling and a stone?",
+          "answer": "David",
+          "evidence": "1 Samuel 17."
+        },
+        {
+          "points": 300,
+          "question": "Which disciple denied knowing Jesus three times before the rooster crowed?",
+          "answer": "Peter",
+          "evidence": "Matthew 26:69–75; Luke 22:54–62."
+        },
+        {
+          "points": 400,
+          "question": "Who interpreted Pharaoh’s dreams about seven healthy cows and seven thin cows?",
+          "answer": "Joseph",
+          "evidence": "Genesis 41."
+        },
+        {
+          "points": 500,
+          "question": "Which New Testament book contains the list of the fruit of the Spirit?",
+          "answer": "Galatians",
+          "evidence": "Galatians 5:22–23."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "Music & Culture",
+    "question": "Lupe Fiasco released his debut studio album in 2006. Its title pairs two things sold at a neighborhood corner store. Name the album.",
+    "answer": "Lupe Fiasco’s Food & Liquor",
+    "evidence": "Accept Food & Liquor."
+  }
+}</script><script>
 'use strict';
-const game=window.READING_GAME; if(!game||game.categories?.length!==5||game.categories.some(c=>c.clues.length!==5)){document.body.textContent='Question file is missing or invalid. Place questions.js beside index.html.';throw new Error('Invalid question file');}
+const originalMarkup='<!doctype html>\n'+document.documentElement.outerHTML;
+const game=JSON.parse(document.getElementById('questionBank').textContent); if(!game||game.categories?.length!==5||game.categories.some(c=>c.clues.length!==5)){document.body.textContent='The embedded question bank is invalid. Replace this HTML file with the original download.';throw new Error('Invalid question file');}
 const originalGame=JSON.parse(JSON.stringify(game));
 const editorKey='family-jeopardy:question-editor:v2:'+game.title+':'+game.subtitle;
 function validEdits(candidate){return candidate&&candidate.categories?.length===5&&candidate.categories.every((c,i)=>c.name===originalGame.categories[i].name&&c.clues?.length===5&&c.clues.every((q,j)=>q.points===originalGame.categories[i].clues[j].points&&typeof q.question==='string'&&q.question.trim()&&typeof q.answer==='string'&&q.answer.trim()&&typeof q.evidence==='string'))&&typeof candidate.final?.question==='string'&&candidate.final.question.trim()&&typeof candidate.final.answer==='string'&&candidate.final.answer.trim()&&typeof candidate.final.evidence==='string';}
@@ -69,7 +256,7 @@ let editDraft=null;
 function showEditor(){editDraft=JSON.parse(JSON.stringify(game));const rows=$('editorRows');rows.replaceChildren();function addRow(q,label){const row=document.createElement('div');row.className='editor-row';const pts=document.createElement('strong');pts.textContent=label;row.append(pts);for(const [field,name] of [['question','Question'],['answer','Expected answer']]){const lab=document.createElement('label');lab.textContent=name;const ta=document.createElement('textarea');ta.value=q[field];ta.setAttribute('aria-label',label+' '+name);ta.oninput=()=>q[field]=ta.value;lab.append(ta);row.append(lab);}const evidenceLabel=document.createElement('label');evidenceLabel.textContent='Answer explanation / acceptable alternatives';evidenceLabel.style.gridColumn='1 / -1';const evidence=document.createElement('textarea');evidence.style.minHeight='45px';evidence.value=q.evidence;evidence.oninput=()=>q.evidence=evidence.value;evidenceLabel.append(evidence);row.append(evidenceLabel);rows.append(row);}
 for(const c of editDraft.categories){const h=document.createElement('h3');h.className='editor-heading';h.textContent=c.name;rows.append(h);c.clues.forEach(q=>addRow(q,String(q.points)));}const h=document.createElement('h3');h.className='editor-heading';h.textContent='Final Jeopardy';rows.append(h);addRow(editDraft.final,'Final');$('editorStatus').textContent='';$('editorOverlay').hidden=false;}
 function commitEditor(){if(!validEdits(editDraft)){$('editorStatus').textContent='Every question and answer must be filled in.';return false;}applyEdits(editDraft);try{localStorage.setItem(editorKey,JSON.stringify(game));$('editorStatus').textContent='Saved on this browser.';}catch(e){$('editorStatus').textContent='Saved for this session; download the file to keep changes.';}render();return true;}
-$('editQuestions').onclick=showEditor;$('editorClose').onclick=()=>{$('editorOverlay').hidden=true;editDraft=null;};$('editorSave').onclick=()=>{commitEditor();};$('editorExport').onclick=()=>{if(!commitEditor())return;const blob=new Blob(['// Updated question bank\nwindow.READING_GAME = '+JSON.stringify(game,null,2)+';\n'],{type:'text/javascript'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='questions.js';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),3000);};$('editorRestore').onclick=()=>{if(!confirm('Restore the original question bank? Your scores will stay.'))return;applyEdits(originalGame);try{localStorage.removeItem(editorKey);}catch(e){}showEditor();render();$('editorStatus').textContent='Original questions restored.';};
+$('editQuestions').onclick=showEditor;$('editorClose').onclick=()=>{$('editorOverlay').hidden=true;editDraft=null;};$('editorSave').onclick=()=>{commitEditor();};$('editorExport').onclick=()=>{if(!commitEditor())return;const doc=new DOMParser().parseFromString(originalMarkup,'text/html');doc.getElementById('questionBank').textContent=JSON.stringify(game,null,2).replace(/</g,'\\u003c');const blob=new Blob(['<!doctype html>\n'+doc.documentElement.outerHTML],{type:'text/html;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='index.html';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),3000);};$('editorRestore').onclick=()=>{if(!confirm('Restore the original question bank? Your scores will stay.'))return;applyEdits(originalGame);try{localStorage.removeItem(editorKey);}catch(e){}showEditor();render();$('editorStatus').textContent='Original questions restored.';};
 
 setText('title',game.title);setText('subtitle',game.subtitle);save();render();document.addEventListener('pointerdown',()=>{preloadTracks();},{once:true});document.addEventListener('keydown',()=>{preloadTracks();},{once:true});
 </script></body></html>
